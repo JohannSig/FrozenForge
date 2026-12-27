@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frozen Forge Studios</title>
+<meta name="description" content="Frozen Forge Studios is an Icelandic software company. We make browser games and a music library for choirs.">
+<link rel="canonical" href="https://frozenforge.is/">
+<meta property="og:title" content="Frozen Forge Studios">
+<meta property="og:description" content="Browser games and a music library for choirs, made in Iceland.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://frozenforge.is/">
+<meta property="og:image" content="https://frozenforge.is/kickstorm.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314252f'/%3E%3Cpath d='M4 10h24v4c-5 0-8 2-8 5v2h4v4H8v-4h4v-2c0-3-3-5-8-5z' fill='%23dcebf0'/%3E%3Cpath d='M12 5h8v3h-8z' fill='%23e4572e'/%3E%3C/svg%3E">
+<style>
+  :root { --ice: #e6f0f3; --iron: #14252f; --slate: #46606d; --line: #b4cad3; --ember: #b93a16; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ice); color: var(--iron); font: 1.0625rem/1.6 system-ui, "Segoe UI", sans-serif; }
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  a { color: inherit; text-underline-offset: .2em; }
+  a:hover { color: var(--ember); }
+  a:focus-visible { outline: 3px solid var(--ember); outline-offset: 4px; }
+  header { padding: clamp(3rem, 9vw, 7rem) 0 clamp(2.5rem, 6vw, 4.5rem); }
+  h1 { font-size: clamp(3.25rem, 13vw, 10rem); font-weight: 800; line-height: .9; letter-spacing: -.045em; margin-left: -.04em; }
+  h1 span { color: var(--ember); }
+  header p { margin-top: 1.75rem; max-width: 34ch; font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.4; }
+  h2 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.02em; }
+  .products { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem 2rem; }
+  .products article:first-child { grid-column: 1 / -1; }
+  .products img { display: block; width: 100%; height: auto; margin-bottom: 1.25rem; }
+  .products p { max-width: 54ch; margin: .4rem 0 .6rem; color: var(--slate); }
+  .products .visit { font-weight: 600; }
+  footer { margin-top: clamp(4rem, 9vw, 7rem); padding: 3rem 0 4rem; border-top: 1px solid var(--line); }
+  dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 1.5rem 2rem; margin-top: 1.5rem; }
+  dt { color: var(--slate); font-size: .9375rem; }
+  dd { margin: 0; font-weight: 600; }
+  address { font-style: normal; }
+  .registry { margin-top: 1.75rem; }
+  @media (max-width: 44rem) {
+    .products, dl { grid-template-columns: 1fr; }
+    dl { justify-content: start; }
+  }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Frozen <span>Forge</span></h1>
+  <p>We’re an Icelandic software company. We make browser games and a music library for choirs.</p>
+</header>
+
+<main class="wrap products">
+  <article>
+    <a href="https://kickstorm.io" tabindex="-1" aria-hidden="true"><img src="kickstorm.jpg" width="1600" height="900" alt=""></a>
+    <h2>Kickstorm</h2>
+    <p>Six-a-side football in pixel art. Play against the computer or in online matches, free and without an account.</p>
+    <a class="visit" href="https://kickstorm.io">Play at kickstorm.io</a>
+  </article>
+  <article>
+    <a href="https://sovereign.is" tabindex="-1" aria-hidden="true"><img src="sovereign.jpg" width="1120" height="630" alt=""></a>
+    <h2>Sovereign Online</h2>
+    <p>Five houses compete for one isle. Everyone gives their orders in secret, then they’re carried out in turn. Free to play.</p>
+    <a class="visit" href="https://sovereign.is">Play at sovereign.is</a>
+  </article>
+  <article>
+    <a href="https://vocals.is" tabindex="-1" aria-hidden="true"><img src="vocals.jpg" width="1120" height="630" alt=""></a>
+    <h2>Vocals</h2>
+    <p>Sheet music, lyrics and practice recordings for choirs, sorted by voice so singers can find their own part.</p>
+    <a class="visit" href="https://vocals.is">Visit vocals.is</a>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Company details</h2>
+    <dl>
+      <div><dt>Registered name</dt><dd>Frozen Forge Studios ehf.</dd></div>
+      <div><dt>Registration number (kennitala)</dt><dd>430412-1320</dd></div>
+      <div><dt>Address</dt><dd><address>Dalprýði 4, 210 Garðabær, Iceland</address></dd></div>
+    </dl>
+    <p class="registry">Registered in 2012. <a href="https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala/4304121320">See our entry in the Icelandic company registry</a></p>
+  </div>
+</footer>
+</body>
+</html>
