@@ -31,11 +31,12 @@
   .products p { max-width: 54ch; margin: .4rem 0 .6rem; color: var(--slate); }
   .products .visit { font-weight: 600; }
   footer { margin-top: clamp(4rem, 9vw, 7rem); padding: 3rem 0 4rem; background: var(--grey); }
-  dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 1.5rem 2rem; margin-top: 1.5rem; }
+  dl { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1.5rem 2rem; margin-top: 1.5rem; }
   dt { color: var(--slate); font-size: .9375rem; }
   dd { margin: 0; font-weight: 600; }
   address { font-style: normal; }
   .registry { margin-top: 1.75rem; }
+  @media (max-width: 68rem) { dl { grid-template-columns: auto auto; justify-content: start; column-gap: 4rem; } }
   @media (max-width: 44rem) {
     .products, dl { grid-template-columns: 1fr; }
     dl { justify-content: start; }
@@ -78,6 +79,7 @@
       <div><dt>Registered name</dt><dd>Frozen Forge Studios ehf.</dd></div>
       <div><dt>Registration number (kennitala)</dt><dd>430412-1320</dd></div>
       <div><dt>Address</dt><dd><address>Dalprýði 4, 210 Garðabær, Iceland</address></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:hello@frozenforge.is">hello@frozenforge.is</a></dd></div>
     </dl>
     <p class="registry">Registered in 2012. <a href="https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala/4304121320">See our entry in the Icelandic company registry</a></p>
   </div>
