@@ -17,7 +17,9 @@ It shows that the company is real and showcases its products.
 - Web records: four A records on the root to GitHub Pages, and `www` as a CNAME to `frozenforge.github.io`.
   Keep them "DNS only" (grey cloud): proxying can stop GitHub from renewing the HTTPS certificate.
 - Don't add a wildcard (`*`) record. Others could claim subdomains on GitHub Pages.
-- Email uses Cloudflare Email Routing, which only forwards incoming mail. Its MX, SPF and DKIM records are managed there. Leave mail records alone unless the task is about email.
+- Incoming email: Cloudflare Email Routing forwards it to Gmail. It manages its own MX, SPF and DKIM records.
+- Outgoing email: Gmail's "Send mail as" through Brevo's SMTP (free plan). The `brevo-code`, `brevo1`/`brevo2._domainkey` and `_dmarc` records belong to it. The SMTP key expires after 90 days without use.
+- Leave mail records alone unless the task is about email.
 - Show the user DNS changes before making them.
 
 ## Content
