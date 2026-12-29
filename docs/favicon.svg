@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Frozen Forge">
+  <rect width="512" height="512" fill="#0a0c10"/>
+  <g transform="translate(-40.5 -87) scale(1.2)">
+    <!-- anvil -->
+    <path fill="#fff" d="M70 176H424V244C364 244 326 266 318 300V312C322 336 348 348 384 352V396H144V352C180 348 206 336 210 312V300C202 264 160 252 140 242C110 228 84 206 70 176Z"/>
+    <!-- ice -->
+    <path fill="#62b6ff" d="M70 176H424V296L388 216H352L332 246L312 216H302L264 322L226 216H208L184 264L160 216L99 215C87 204 77 191 70 176Z"/>
+  </g>
+</svg>

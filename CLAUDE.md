@@ -14,10 +14,10 @@ It shows that the company is real and showcases its products.
 
 - `frozenforge.is` is registered at ISNIC (isnic.is), which is where its nameservers are set.
 - DNS is on Cloudflare's Free plan (moved from 1984 on 2026-12-28).
-- Web records: four A records on the root to GitHub Pages, and `www` as a CNAME to `johannsig.github.io`.
+- Web records: four A records on the root to GitHub Pages, and `www` as a CNAME to `frozenforge.github.io`.
   Keep them "DNS only" (grey cloud): proxying can stop GitHub from renewing the HTTPS certificate.
 - Don't add a wildcard (`*`) record. Others could claim subdomains on GitHub Pages.
-- MX and `autoconfig` still point to 1984. Leave mail records alone unless the task is about email.
+- Email uses Cloudflare Email Routing, which only forwards incoming mail. Its MX, SPF and DKIM records are managed there. Leave mail records alone unless the task is about email.
 - Show the user DNS changes before making them.
 
 ## Content
